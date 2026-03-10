@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskFlow Lite</title>
+
+<link rel="stylesheet" href="styles/main.css">
+<link rel="stylesheet" href="styles/utilities.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>TaskFlow Lite</h1>
+<p class="tagline">Your client-side task management solution</p>
+
+<form id="task-form">
+<input
+id="task-input"
+type="text"
+placeholder="Enter a new task..."
+maxlength="120"
+autocomplete="off"
+/>
+<button type="submit">Add Task</button>
+<p id="error-message" class="error"></p>
+</form>
+
+<div class="filters">
+<button data-filter="all" class="filter active">All</button>
+<button data-filter="active" class="filter">Active</button>
+<button data-filter="completed" class="filter">Completed</button>
+</div>
+
+<ul id="task-list"></ul>
+
+<div class="stats">
+<span id="task-count">0 tasks</span>
+</div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
